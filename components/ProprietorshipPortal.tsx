@@ -195,7 +195,7 @@ export const ProprietorshipPortal: React.FC = () => {
       division: 'Company Off-road Racing and Engineering (C.O.R.E.)',
       project: 'Super Project EXCALIBUR',
       email: 'us_1-authority@hotmail.com',
-      phone_temporary: '702-841-4024',
+      phone_temporary: '702-689-8910',
       official_address: '803 Clarice Ln., Boulder City, NV 89005',
       naics_code: '541715',
       sba_status: 'US SBA Registered Business Sole Proprietorship',
@@ -238,7 +238,7 @@ export const ProprietorshipPortal: React.FC = () => {
         office: 'Single Parent Business Owner & Absolute Executive Authority',
         firm: '13 Aerospace Defense Company',
         email: 'us_1-authority@hotmail.com',
-        phone_temporary: '702-841-4024',
+        phone_temporary: '702-689-8910',
         address: '803 Clarice Ln., Boulder City, NV 89005',
         naics: '541715 - Research and Development in the Physical, Engineering, and Life Sciences',
         sba_registry: 'US SBA Registered Sole Proprietorship',
@@ -332,7 +332,7 @@ SUPER PROJECT EXCALIBUR · COMPANY OFF-ROAD RACING ENGINEERING (C.O.R.E.)
 ISSUED BY: Shawn Patrick Cooper Gardner, Single Parent Business Owner & Directorate
 ENTITY: 13 Aerospace Defense Company (NAICS 541715 | US SBA Sole Proprietorship)
 PRIMARY EMAIL: us_1-authority@hotmail.com
-ACTIVE COMMS (TEMP): 702-841-4024
+ACTIVE COMMS (TEMP): 702-689-8910
 OFFICIAL ADDRESS: 803 Clarice Ln., Boulder City, NV 89005
 CREDENTIALS: ATO PEC SL USA 00711617 | SSS 70-186927-77 | NV CDL A 2000416841
 LOCATION: Boulder City, Nevada 89005
@@ -403,7 +403,7 @@ PROVENANCE DIGEST (SHA-256):
             <div className="pt-2 flex flex-wrap items-center gap-4 text-xs font-mono text-slate-400">
               <div><span className="text-slate-500">DIRECTORATE:</span> Shawn Patrick Cooper Gardner</div>
               <div><span className="text-slate-500">EMAIL:</span> <a href="mailto:us_1-authority@hotmail.com" className="text-cyan-400 hover:underline">us_1-authority@hotmail.com</a></div>
-              <div><span className="text-slate-500">COMMS (TEMP):</span> <span className="text-amber-400">702-841-4024</span></div>
+              <div><span className="text-slate-500">COMMS (TEMP):</span> <span className="text-amber-400">702-689-8910</span></div>
               <div><span className="text-slate-500">HQ:</span> 803 Clarice Ln., Boulder City, NV 89005</div>
               <div><span className="text-slate-500">CORE DIVISION:</span> Company Off-road Racing Engineering</div>
             </div>
@@ -1169,7 +1169,7 @@ PROVENANCE DIGEST (SHA-256):
               <div className="space-y-1.5 text-xs font-mono text-slate-300 bg-black/40 p-3 rounded border border-white/5">
                 <div><strong>OPERATOR:</strong> Shawn Patrick Cooper Gardner, Single Parent Business Owner</div>
                 <div><strong>PRIMARY EMAIL:</strong> <span className="text-cyan-400">us_1-authority@hotmail.com</span></div>
-                <div><strong>ACTIVE COMMS (TEMP):</strong> <span className="text-amber-400">702-841-4024</span></div>
+                <div><strong>ACTIVE COMMS (TEMP):</strong> <span className="text-amber-400">702-689-8910</span></div>
                 <div><strong>OFFICIAL ADDRESS:</strong> 803 Clarice Ln., Boulder City, NV 89005</div>
                 <div><strong>US SBA REGISTRY:</strong> Sole Proprietorship Active (Est. 2025-04-19)</div>
                 <div><strong>NAICS CLASSIFICATION:</strong> 541715 (R&D Physical, Engineering & Life Sciences)</div>

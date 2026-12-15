@@ -652,7 +652,7 @@ const SCHEMAS: SchemaDefinition[] = [
         dba: '13 Aerospace Defense Company',
         role: 'Principal Architect & Operational Lead',
         hierarchy_level: 'Root-Authority',
-        operational_line: '702-841-8024',
+        operational_line: '702-689-8910',
       },
       command_device: {
         model: 'TAB-8US2',
