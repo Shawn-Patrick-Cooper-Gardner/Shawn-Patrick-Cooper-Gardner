@@ -2044,7 +2044,7 @@ export const PartsInvoiceSection: React.FC = () => {
             <div className="space-y-0.5 text-[10px] text-slate-400">
               <div>PEC: 00711617 | SSS: 70-186927-77</div>
               <div>Direct Dispatch: us_1-authority@hotmail.com</div>
-              <div>Direct Phone: 702 841 4024</div>
+              <div>Direct Phone: 702 689 8910</div>
             </div>
           </div>
         </div>
