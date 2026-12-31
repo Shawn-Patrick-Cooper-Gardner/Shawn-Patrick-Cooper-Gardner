@@ -1,0 +1,22 @@
+{
+  "archive_id": "SPG_13ADC_MASTER_HISTORICAL_ARCHIVE_2026-12-30",
+  "archive_date": "2026-12-30",
+  "status": "structure_only",
+  "description": "Empty directory scaffold; no historical records are included.",
+  "top_level_directories": [
+    "00_ADMINISTRATION",
+    "01_CONVERSATIONS",
+    "02_EMAIL_GMAIL_PRIMARY",
+    "03_EMAIL_GMAIL_SECONDARY",
+    "04_EMAIL_OUTLOOK",
+    "05_ATTACHMENTS",
+    "06_BUSINESS_IDENTITY",
+    "07_FINANCE",
+    "08_FEDERAL_PROCUREMENT",
+    "09_TECHNOLOGY_SP3",
+    "10_PROJECTS",
+    "11_OPERATIONS",
+    "12_METADATA",
+    "99_UNCLASSIFIED_PENDING_REVIEW"
+  ]
+}
